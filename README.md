@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://hub.docker.com/r/cayalume/sehua-115bot"><img src="https://img.shields.io/docker/pulls/cayalume/sehua-115bot?label=pulls&logo=docker&logoColor=white&color=2496ed" alt="docker pulls"></a>
   <a href="https://hub.docker.com/r/cayalume/sehua-115bot/tags"><img src="https://img.shields.io/docker/image-size/cayalume/sehua-115bot/latest?label=image%20size" alt="image size"></a>
-  <img src="https://img.shields.io/badge/version-v1.2.1-blue" alt="version">
-  <img src="https://img.shields.io/badge/updated-2026--11--22-brightgreen" alt="updated">
+  <img src="https://img.shields.io/badge/version-v1.2.2-blue" alt="version">
+  <img src="https://img.shields.io/badge/updated-2026--12--01-brightgreen" alt="updated">
   <img src="https://img.shields.io/badge/arch-amd64%20%7C%20arm64-informational" alt="arch">
   <a href="https://t.me/sehua_115bot"><img src="https://img.shields.io/badge/Telegram-交流群-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
@@ -425,7 +425,20 @@ LTX 的接口有 Cloudflare Turnstile 人机验证，程序会自动用无头浏
 ## 📦 更新日志
 
 <details open>
-<summary><b>🚀 v1.2.0</b> · <code>2026-11-21</code></summary>
+<summary><b>🚀 v1.2.2</b> · <code>2026-12-01</code></summary>
+
+<br>
+
+- ✨ 优化刮削规则，父目录按演员命名时，刮削时识别不到演员会创建未知演员父目录
+- 🐛 修复手动删除 115 云端目录后回传永久失败问题
+- 🐛 修复tg爬虫命令和自动命令无法触发问题
+- 🐛 修复LTX 字幕映射自动同步无法关闭导致空跑问题
+
+
+</details>
+
+<details>
+<summary><b>🧩 v1.2.0</b> · <code>2026-11-21</code></summary>
 
 <br>
 
