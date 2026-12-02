@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://hub.docker.com/r/cayalume/sehua-115bot"><img src="https://img.shields.io/docker/pulls/cayalume/sehua-115bot?label=pulls&logo=docker&logoColor=white&color=2496ed" alt="docker pulls"></a>
   <a href="https://hub.docker.com/r/cayalume/sehua-115bot/tags"><img src="https://img.shields.io/docker/image-size/cayalume/sehua-115bot/latest?label=image%20size" alt="image size"></a>
-  <img src="https://img.shields.io/badge/version-v1.2.3-blue" alt="version">
-  <img src="https://img.shields.io/badge/updated-2026--12--02-brightgreen" alt="updated">
+  <img src="https://img.shields.io/badge/version-v1.2.4-blue" alt="version">
+  <img src="https://img.shields.io/badge/updated-2026--12--03-brightgreen" alt="updated">
   <img src="https://img.shields.io/badge/arch-amd64%20%7C%20arm64-informational" alt="arch">
   <a href="https://t.me/sehua_115bot"><img src="https://img.shields.io/badge/Telegram-交流群-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
@@ -425,7 +425,17 @@ LTX 的接口有 Cloudflare Turnstile 人机验证，程序会自动用无头浏
 ## 📦 更新日志
 
 <details open>
-<summary><b>🚀 v1.2.2</b> · <code>2026-12-01</code></summary>
+<summary><b>🚀 v1.2.4</b> · <code>2026-12-03</code></summary>
+
+<br>
+
+- 🐛 修复了一些已知bug
+
+
+</details>
+
+<details>
+<summary><b>🧩 v1.2.2</b> · <code>2026-12-01</code></summary>
 
 <br>
 
