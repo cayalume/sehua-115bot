@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://hub.docker.com/r/cayalume/sehua-115bot"><img src="https://img.shields.io/docker/pulls/cayalume/sehua-115bot?label=pulls&logo=docker&logoColor=white&color=2496ed" alt="docker pulls"></a>
   <a href="https://hub.docker.com/r/cayalume/sehua-115bot/tags"><img src="https://img.shields.io/docker/image-size/cayalume/sehua-115bot/latest?label=image%20size" alt="image size"></a>
-  <img src="https://img.shields.io/badge/version-v1.2.5-blue" alt="version">
-  <img src="https://img.shields.io/badge/updated-2026--12--04-brightgreen" alt="updated">
+  <img src="https://img.shields.io/badge/version-v1.2.6-blue" alt="version">
+  <img src="https://img.shields.io/badge/updated-2026--12--05-brightgreen" alt="updated">
   <img src="https://img.shields.io/badge/arch-amd64%20%7C%20arm64-informational" alt="arch">
   <a href="https://t.me/sehua_115bot"><img src="https://img.shields.io/badge/Telegram-交流群-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
@@ -425,7 +425,18 @@ LTX 的接口有 Cloudflare Turnstile 人机验证，程序会自动用无头浏
 ## 📦 更新日志
 
 <details open>
-<summary><b>🚀 v1.2.5</b> · <code>2026-12-04</code></summary>
+<summary><b>🚀 v1.2.6</b> · <code>2026-12-05</code></summary>
+
+<br>
+
+- ✨ 优化黄果短剧封面刮削逻辑，未刮削到海报的剧目下次自动抓取任务开始时会自动补全
+- 🐛 修复黄果短剧回传完成后不发送tg通知问题
+
+
+</details>
+
+<details>
+<summary><b>🧩 v1.2.5</b> · <code>2026-12-04</code></summary>
 
 <br>
 
