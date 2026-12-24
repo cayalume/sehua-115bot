@@ -436,7 +436,7 @@ LTX 的接口有 Cloudflare Turnstile 人机验证，程序会自动用无头浏
 </details>
 
 <details>
-<summary><b>v1.2.8</b> · <code>2026-12-13</code></summary>
+<summary><b>🧩 v1.2.8</b> · <code>2026-12-13</code></summary>
 
 <br>
 
